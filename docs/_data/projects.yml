@@ -391,12 +391,12 @@
 
 - id: music-automatic
   name: "Music Automatic"
-  summary: "פרויקט לאוטומציה של סידור תיקיות מוזיקה, למי שרוצה לעיין בקוד ולהתנסות בתהליכי ארגון נוספים"
-  url: "https://github.com/NHLOCAL/Music-Automatic"
+  summary: "ארגון ספריית המוזיקה, זיהוי אלבומים כפולים ותיקון שמות ותגיות"
+  url: "https://nhlocal.github.io/Music-Automatic/"
   categories: [music, computer]
-  kind: "כלי פיתוח"
-  platform: "קוד מקור"
-  action: "לקוד ולתיעוד"
+  kind: "תוכנה"
+  platform: "Windows"
+  action: "לפרטים ולהורדה"
   icon: folders
   logo: "/assets/images/projects/music-automatic.png"
   logo_source: "https://github.com/NHLOCAL/Music-Automatic/blob/main/album_deduplicator/frontend/public/app-icon.png"
@@ -404,7 +404,6 @@
   keywords: ["מוזיקה", "מוסיקה", "אוטומציה", "סידור", "תיקיות", "מיון", "Music Automatic"]
   featured: false
   source: "https://github.com/NHLOCAL/Music-Automatic"
-  status: "בפיתוח"
 
 - id: nodebb-exporter
   name: "מייצא שרשורים"
