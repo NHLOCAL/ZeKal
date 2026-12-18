@@ -63,6 +63,22 @@
   featured: true
   source: "https://singles-sorter.ze-kal.top/"
 
+- id: music-automatic
+  name: "Music Automatic"
+  summary: "ארגון ספריית המוזיקה, זיהוי אלבומים כפולים ותיקון שמות ותגיות"
+  url: "https://nhlocal.github.io/Music-Automatic/"
+  categories: [music, computer]
+  kind: "תוכנה"
+  platform: "Windows"
+  action: "לפרטים ולהורדה"
+  icon: folders
+  logo: "/assets/images/projects/music-automatic.png"
+  logo_source: "https://github.com/NHLOCAL/Music-Automatic/blob/main/album_deduplicator/frontend/public/app-icon.png"
+  accent: coral
+  keywords: ["מוזיקה", "מוסיקה", "אוטומציה", "סידור", "תיקיות", "מיון", "Music Automatic"]
+  featured: false
+  source: "https://github.com/NHLOCAL/Music-Automatic"
+
 - id: shamor-zachor
   name: "שמור וזכור"
   summary: "עוקבים אחרי ההספק בספרי קודש, מסמנים חזרות ורואים את ההתקדמות בלימוד. המידע נשמר במכשיר ואפשר לגבות אותו לקובץ"
@@ -388,22 +404,6 @@
   featured: false
   source: "https://github.com/NHLOCAL/is-this-bible"
   status: "פרויקט ותיק"
-
-- id: music-automatic
-  name: "Music Automatic"
-  summary: "ארגון ספריית המוזיקה, זיהוי אלבומים כפולים ותיקון שמות ותגיות"
-  url: "https://nhlocal.github.io/Music-Automatic/"
-  categories: [music, computer]
-  kind: "תוכנה"
-  platform: "Windows"
-  action: "לפרטים ולהורדה"
-  icon: folders
-  logo: "/assets/images/projects/music-automatic.png"
-  logo_source: "https://github.com/NHLOCAL/Music-Automatic/blob/main/album_deduplicator/frontend/public/app-icon.png"
-  accent: coral
-  keywords: ["מוזיקה", "מוסיקה", "אוטומציה", "סידור", "תיקיות", "מיון", "Music Automatic"]
-  featured: false
-  source: "https://github.com/NHLOCAL/Music-Automatic"
 
 - id: nodebb-exporter
   name: "מייצא שרשורים"
